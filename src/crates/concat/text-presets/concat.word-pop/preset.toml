@@ -1,0 +1,17 @@
+id = "concat.word-pop"
+name = "Word Pop"
+language = "Latin"
+order = 36
+offsetY = 0.3
+
+[animation]
+enter = { move = "pop", seconds = 0.2 }
+
+[style]
+content = "Word Pop"
+fontFamily = "Inter"
+fontWeight = 900
+fontSize = 0.09
+color = "#ffffff"
+background = "#1f66d1"
+shadow = false
